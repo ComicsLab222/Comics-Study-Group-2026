@@ -8,6 +8,8 @@ Tugas praktis untuk menguji pemahaman setelah mempelajari materi di [`Resource/`
 | -- | ---------- | ------ | -------- |
 | 01 | [Linux Fundamental](Assignment-01-Linux-Fundamental.md) | [Lesson 01](../Resource/Lesson-01-Linux-Fundamental.md) | 14 Okt 2026, 23:59 WIB |
 | 02 | [Linux & Shell](Assignment-02-Linux-Shell.md) | [Lesson 02](../Resource/Lesson-02-Linux-Shell.md) | 21 Okt 2026, 23:59 WIB |
+| 03 | [SSH & Networking](Assignment-03-SSH-Networking.md) | [Lesson 03](../Resource/Lesson-03-SSH-Networking.md) | 28 Okt 2026, 23:59 WIB |
+| 04 | [Process & Resource Management](Assignment-04-Process-Resource-Management.md) | [Lesson 04](../Resource/Lesson-04-Process-Resource-Management.md) | 4 Nov 2026, 23:59 WIB |
 
 ## Supporting Files
 

@@ -8,6 +8,8 @@ Latihan dan tugas implementasi untuk menguji pemahaman setelah mempelajari mater
 | -- | ---------- | ------ | -------- |
 | 01 | [Web Fundamental](Assignment-01-Web-Fundamental.md) | [Lesson 01](../Resource/Lesson-01-Web-Fundamental.md) | 14 Okt 2026, 23:59 WIB |
 | 02 | [HTML & CSS](Assignment-02-HTML-CSS.md) | [Lesson 02](../Resource/Lesson-02-HTML-CSS.md) | 21 Okt 2026, 23:59 WIB |
+| 03 | [JavaScript Fundamental](Assignment-03-JavaScript-Fundamental.md) | [Lesson 03](../Resource/Lesson-03-JavaScript-Fundamental.md) | 28 Okt 2026, 23:59 WIB |
+| 04 | [Git & GitHub](Assignment-04-Git-GitHub.md) | [Lesson 04](../Resource/Lesson-04-Git-GitHub.md) | 4 Nov 2026, 23:59 WIB |
 
 ## Cara Pengumpulan
 

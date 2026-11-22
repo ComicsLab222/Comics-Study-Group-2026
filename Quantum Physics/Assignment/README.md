@@ -8,6 +8,8 @@ Tugas dan latihan untuk menguji pemahaman setelah mempelajari materi di [`Resour
 | -- | ---------- | ------ | -------- |
 | 01 | [Introduction to Quantum Physics](Assignment-01-Intro-Quantum-Physics.md) | [Lesson 01](../Resource/Lesson-01-Intro-Quantum-Physics.md) | 14 Okt 2026, 23:59 WIB |
 | 02 | [Linear Algebra for Quantum Mechanics](Assignment-02-Linear-Algebra-QM.md) | [Lesson 02](../Resource/Lesson-02-Linear-Algebra-QM.md) | 21 Okt 2026, 23:59 WIB |
+| 03 | [Qubit & Quantum State](Assignment-03-Qubit-Quantum-State.md) | [Lesson 03](../Resource/Lesson-03-Qubit-Quantum-State.md) | 28 Okt 2026, 23:59 WIB |
+| 04 | [Quantum Measurement](Assignment-04-Quantum-Measurement.md) | [Lesson 04](../Resource/Lesson-04-Quantum-Measurement.md) | 4 Nov 2026, 23:59 WIB |
 
 ## Cara Pengumpulan
 
